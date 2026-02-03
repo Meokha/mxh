@@ -1,0 +1,8 @@
+{
+  "name": "2/3",
+  "description": "A professional enterprise social networking platform similar to Meta Workplace, featuring real-time chat, video calling, group collaboration, and AI-powered workspace assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
